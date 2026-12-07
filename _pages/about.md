@@ -11,9 +11,18 @@ Hello! I'm a Master's student in [John R. Stinchcombe](https://stinchcombe.eeb.u
 
 Previously, I completed an Honours in Plant Biology at the University of British Columbia in [Marco Todesco's lab](https://todescolab.msl.ubc.ca/) where I studied the genetic regulation of ultraviolet (UV) patterns (patterns visible to pollinators which can perceive UV-wavelengths of light) found on sunflower petals using RNA-seq and small RNA-seq approaches. 
 
-<figure style="text-align: center; margin: 1.5em 0;">
-  <img src="/images/IMG_4297.jpeg" alt="Me standing in front of scientific poster" style="max-width: 100%; width: 300px;">
-  <figcaption style="font-size: 0.9em; color: #666;">Me at Evolution 2026.</figcaption>
-</figure> 
+<table align="center" style="border: none; border-collapse: collapse;">
+  <tr style="border: none;">
+    <td align="center" style="border: none; padding: 0px; vertical-align: top;">
+      <img src="/images/IMG_4297.jpeg" alt="Me standing in front of scientific poster" width="300"><br>
+      <sub style="font-size: 0.9em; color: #666;">Me at Evolution 2026.</sub>
+    </td>
+    <td align="center" style="border: none; padding: 0px; vertical-align: top;">
+      <img src="/images/sunflower_R4.5.jpeg" alt="Developing sunflower inflorescence" width="300"><br>
+      <sub style="font-size: 0.9em; color: #666;">Developing sunflower infloresence.</sub>
+    </td>
+  </tr>
+</table>
+
 
 This website is currently under construction so apologies for the few loose-wires or leaks (broken links and vestigial template-text) here or there. I have plans to populate this website with past and current research in the near future. 
