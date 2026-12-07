@@ -11,8 +11,8 @@ locale                   : "en-US"
 site_theme               : "default" # Currently available options are "default", "air"
 title                    : "Justin Chan"
 title_separator          : "-"
-name                     : &name "Justin Chan"
-description              : &description "Justin Chan's academic portfolio"   # Update this with a general description of your site, this is the default if not overridden by a page
+name                     : &name "Justin A. Chan"
+description              : &description "Justin A. Chan's academic portfolio"   # Update this with a general description of your site, this is the default if not overridden by a page
 url                      : https://justin-achan.github.io/ # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -24,13 +24,13 @@ repository               : "https://github.com/justin-achan/justin-achan.github.
 author:
   # Biographic information
   avatar           : "profile_photo_1.jpeg"
-  name             : "Justin Chan"
+  name             : "Justin A. Chan"
   pronouns         : "he/him"
-  bio              : "Undergraduate student at The University of British Columbia interested in studiing plant adaptation through genomic methods."
-  location         : "Vancouver, Canada"
-  employer         : "The University of British Columbia"
+  bio              : "Master's student at the University of Toronto interested in studiing plant genome evolution."
+  location         : "Toronto, Ontario, CA"
+  employer         : "The University of Toronto"
   uri              : # URL
-  email            : "justinc8@student.ubc.ca" 
+  email            : "justinarthur.chan@mail.utoronto.ca" 
 
   # Academic websites
   academia         : # URL
