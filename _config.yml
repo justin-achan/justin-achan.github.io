@@ -26,8 +26,8 @@ author:
   avatar           : "profile_photo_1.jpeg"
   name             : "Justin A. Chan"
   pronouns         : "he/him"
-  bio              : "Master's student at the University of Toronto interested in studiing plant genome evolution."
-  location         : "Toronto, Ontario, CA"
+  #bio              : "Master's student at the University of Toronto interested in studiing plant genome evolution."
+  #location         : "Toronto, Ontario, CA"
   employer         : "The University of Toronto"
   uri              : # URL
   email            : "justinarthur.chan@mail.utoronto.ca" 
